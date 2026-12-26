@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.env*
+!.env.example
+.data/
+.taste-skill/
+test-results/
+*.tsbuildinfo
+*.log
+next-env.d.ts
