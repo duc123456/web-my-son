@@ -1,0 +1,909 @@
+# MỤC 0 — MANDATORY TASTE SKILL INTEGRATION
+
+## Cài đặt và sử dụng Design Skill
+
+Bắt buộc sử dụng bộ skill thiết kế UI/UX từ repository:
+
+https://github.com/Leonxlnx/taste-skill
+
+Lệnh cài đặt:
+
+`npx skills add Leonxlnx/taste-skill -a codex`
+
+Trước khi bắt đầu thiết kế hoặc viết code:
+
+1. Kiểm tra Taste Skill đã được cài đặt hay chưa.
+2. Cài đặt nếu chưa có.
+3. Đọc đầy đủ SKILL.md và các tài liệu hướng dẫn liên quan.
+4. Sử dụng design-taste-frontend trong toàn bộ quá trình thiết kế và phát triển Front-end.
+5. Áp dụng các nguyên tắc viết nội dung của Taste Skill để cải thiện tiêu đề, CTA và nội dung website.
+6. Kiểm tra giao diện bằng trình duyệt và chỉnh sửa trực tiếp những vấn đề phát hiện được.
+
+## Art Direction
+
+Kết hợp các phong cách:
+
+- Premium Industrial Corporate.
+- Modern Editorial Design.
+- High-end B2B Website.
+- Swiss-inspired Typography.
+- Cinematic Industrial Photography.
+- Purposeful Micro-interactions.
+
+Website MY SON COMPANY LTD phải có ngôn ngữ thiết kế riêng, chất lượng tương đương một website được thực hiện bởi một design studio chuyên nghiệp.
+
+## Anti-Generic AI Design
+
+Nghiêm cấm:
+
+- Sử dụng bố cục card lặp đi lặp lại trên tất cả các section.
+- Lạm dụng Bento Grid.
+- Lạm dụng pill-shaped buttons.
+- Lạm dụng gradient, glassmorphism hoặc hiệu ứng phát sáng.
+- Sử dụng icon trang trí không có ý nghĩa.
+- Sử dụng hero, heading và bố cục quá phổ thông.
+- Lặp lại cùng một layout trên mọi trang.
+- Sử dụng nội dung sáo rỗng, dài dòng.
+- Tạo hiệu ứng chuyển động không phục vụ trải nghiệm.
+- Thiết kế giao diện doanh nghiệp giống SaaS dashboard.
+- Sử dụng hình ảnh công nghiệp không phù hợp với lĩnh vực kinh doanh.
+
+## Layout Strategy
+
+Áp dụng Taste Skill để tạo ra các bố cục đa dạng:
+
+- Asymmetric layout.
+- Editorial grid.
+- Full-width photography.
+- Split-screen hero.
+- Overlapping image composition.
+- Large-scale typography.
+- Structured industrial grid.
+- Alternating content sections.
+- Layered visual composition.
+
+Mỗi section phải có mục đích rõ ràng, có phân cấp thị giác và khoảng cách hợp lý.
+
+Mỗi trang con phải được thiết kế riêng theo mục tiêu nội dung, không đơn giản sao chép layout trang chủ.
+
+## Design Quality Control
+
+Trước khi hoàn thành mỗi trang:
+
+- Kiểm tra hệ thống typography.
+- Kiểm tra visual hierarchy.
+- Kiểm tra alignment và spacing.
+- Kiểm tra chất lượng hình ảnh.
+- Kiểm tra tính thống nhất thương hiệu.
+- Kiểm tra nội dung dư thừa.
+- Kiểm tra trải nghiệm tương tác.
+- Kiểm tra accessibility.
+- Kiểm tra responsive.
+- Chụp ảnh màn hình bằng trình duyệt để đánh giá thiết kế thực tế.
+
+Thực hiện chu trình:
+
+Design → Implement → Render → Review → Refine.
+
+Không chấp nhận kết quả thiết kế đầu tiên nếu vẫn còn mang phong cách template phổ thông.
+
+Không chỉ cài đặt Taste Skill rồi bỏ qua. Phải thực sự áp dụng các hướng dẫn của skill trong từng giai đoạn triển khai.
+
+Trong trường hợp có xung đột giữa hướng dẫn của Taste Skill và yêu cầu thương hiệu MY SON COMPANY LTD, ưu tiên nhận diện thương hiệu, tính chuyên nghiệp, khả năng sử dụng và mục tiêu kinh doanh của website.
+
+# MASTER PROMPT — MY SON COMPANY LTD CORPORATE WEBSITE
+
+## 1. Vai trò và nhiệm vụ
+
+Hãy đóng vai một đội ngũ phát triển website chuyên nghiệp gồm:
+
+- Senior UI/UX Designer.
+- Art Director chuyên thiết kế website doanh nghiệp công nghiệp B2B.
+- Senior Front-end Developer.
+- Back-end Developer.
+- SEO Specialist.
+- Brand Identity Designer.
+
+Nhiệm vụ là thiết kế và xây dựng một website doanh nghiệp đa trang hoàn chỉnh, cao cấp, hiện đại và có khả năng triển khai thực tế cho **CÔNG TY TNHH MY SƠN — MY SON COMPANY LTD**.
+
+Không xây dựng website theo dạng landing page đơn thuần. Hãy tạo một hệ thống website có kiến trúc rõ ràng, điều hướng giữa các trang, các trang chi tiết, chức năng quản trị nội dung và khả năng mở rộng lâu dài.
+
+## 2. Thông tin doanh nghiệp
+
+Tên tiếng Việt: CÔNG TY TNHH MY SƠN.
+
+Tên tiếng Anh: MY SON COMPANY LTD.
+
+Lĩnh vực kinh doanh chính:
+
+- Phân phối tro bay — Fly Ash Distribution.
+- Phân phối xi măng — Cement Distribution.
+- Dịch vụ vận chuyển bằng xe bồn — Bulk Tanker Transportation.
+- Phân phối dầu nhờn công nghiệp — Lubricant Distribution.
+
+Khách hàng mục tiêu:
+
+- Nhà máy sản xuất bê tông.
+- Trạm trộn bê tông thương phẩm.
+- Nhà máy xi măng.
+- Doanh nghiệp sản xuất vật liệu xây dựng.
+- Nhà thầu xây dựng.
+- Doanh nghiệp vận tải và logistics.
+- Các nhà máy, khu công nghiệp.
+- Đại lý và nhà phân phối vật liệu công nghiệp.
+
+Mục tiêu website:
+
+- Nâng cao hình ảnh và uy tín thương hiệu.
+- Giới thiệu sản phẩm và dịch vụ.
+- Thể hiện năng lực vận tải và cung ứng.
+- Thu hút khách hàng doanh nghiệp.
+- Tăng số lượng yêu cầu báo giá.
+- Cung cấp thông tin, tài liệu kỹ thuật sản phẩm.
+- Xây dựng kênh tin tức chuyên ngành.
+- Tối ưu khả năng xuất hiện trên Google.
+
+Thông điệp thương hiệu đề xuất:
+
+**“Vững nguồn cung – Thông suốt vận tải – Đồng hành phát triển.”**
+
+## 3. Định hướng thiết kế UI/UX
+
+Phong cách chủ đạo:
+
+**Premium Industrial Corporate Website + Modern Editorial Design.**
+
+Website phải truyền tải được:
+
+- Sự chuyên nghiệp.
+- Uy tín và đáng tin cậy.
+- Năng lực công nghiệp.
+- Tính chính xác.
+- Quy mô vận hành.
+- Tinh thần hợp tác lâu dài.
+
+### Hệ thống nhận diện thương hiệu
+
+Sử dụng logo MY SON COMPANY LTD được cung cấp làm cơ sở thiết kế.
+
+Giữ nguyên biểu tượng, màu sắc nhận diện và tỷ lệ logo. Có thể chuẩn bị phiên bản nền trong suốt và phiên bản hiển thị phù hợp với header nếu cần, nhưng không tự ý thay đổi biểu tượng thương hiệu.
+
+Bảng màu đề xuất:
+
+- Primary Navy: #10234C.
+- Brand Blue: #153DD1.
+- Accent Red: #E5252A.
+- Background White: #FFFFFF.
+- Background Light: #F3F5F8.
+- Text Dark: #17212E.
+- Text Secondary: #64748B.
+
+Font chữ:
+
+- Be Vietnam Pro hoặc Inter.
+- Hỗ trợ đầy đủ tiếng Việt.
+- Tiêu đề lớn, mạnh mẽ, có phân cấp rõ ràng.
+- H1 desktop: 48–64px.
+- H1 mobile: 32–40px.
+- H2: 28–40px.
+- Nội dung: 16–18px.
+
+### Yêu cầu thẩm mỹ
+
+- Bố cục rộng, thoáng, có chiều sâu.
+- Sử dụng hình ảnh công nghiệp kích thước lớn.
+- Kết hợp bố cục đối xứng và bất đối xứng có chủ đích.
+- Ưu tiên hình ảnh thực tế thay vì hình minh họa hoạt hình.
+- Sử dụng khoảng trắng hợp lý.
+- Đan xen các section nền trắng, xám sáng và xanh navy.
+- Có thể sử dụng hình ảnh full-width, split layout và editorial grid.
+- Hạn chế lạm dụng card bo tròn, gradient, glassmorphism và bóng đổ.
+- Không tạo giao diện giống dashboard quản trị hoặc template AI phổ thông.
+- Mỗi trang có bố cục riêng nhưng phải thống nhất hệ thống thiết kế.
+
+## 4. Kiến trúc website
+
+Xây dựng các route sau:
+
+### Trang chính
+
+- `/` — Trang chủ.
+- `/gioi-thieu` — Giới thiệu công ty.
+- `/san-pham` — Danh mục sản phẩm.
+- `/dich-vu` — Danh mục dịch vụ.
+- `/nang-luc` — Năng lực doanh nghiệp.
+- `/du-an` — Dự án tiêu biểu.
+- `/doi-tac` — Khách hàng và đối tác.
+- `/tin-tuc` — Tin tức.
+- `/thu-vien` — Thư viện hình ảnh, tài liệu.
+- `/lien-he` — Liên hệ.
+- `/bao-gia` — Yêu cầu báo giá.
+
+### Trang sản phẩm
+
+- `/san-pham/tro-bay`
+- `/san-pham/xi-mang`
+- `/san-pham/dau-nhon`
+- `/san-pham/[slug]` — Trang chi tiết từng sản phẩm.
+
+### Trang dịch vụ và năng lực
+
+- `/dich-vu/van-chuyen-xe-bon`
+- `/dich-vu/giai-phap-cung-ung`
+- `/nang-luc/doi-xe`
+- `/nang-luc/kho-bai`
+- `/nang-luc/quan-ly-chat-luong`
+
+### Trang tin tức, dự án và chính sách
+
+- `/tin-tuc/danh-muc/[slug]`
+- `/tin-tuc/[slug]`
+- `/du-an/[slug]`
+- `/chinh-sach-bao-mat`
+- `/dieu-khoan-su-dung`
+
+Tất cả các route phải hoạt động thực tế, có liên kết điều hướng và nội dung phù hợp, không sử dụng liên kết giả.
+
+## 5. Thiết kế Header và Navigation
+
+### Top Bar
+
+Hiển thị:
+
+- Hotline.
+- Email.
+- Giờ làm việc nếu có.
+- Chuyển đổi ngôn ngữ VI / EN nếu website hỗ trợ song ngữ hoàn chỉnh.
+
+### Main Header
+
+Logo bên trái.
+
+Menu điều hướng:
+
+- Trang chủ.
+- Giới thiệu.
+- Sản phẩm.
+- Dịch vụ.
+- Năng lực.
+- Dự án.
+- Tin tức.
+- Liên hệ.
+
+Nút CTA nổi bật: **Nhận báo giá**.
+
+Yêu cầu:
+
+- Sticky header khi cuộn trang.
+- Có trạng thái active theo trang hiện tại.
+- Mega menu cho danh mục sản phẩm và dịch vụ.
+- Hiệu ứng hover tinh tế.
+- Mobile menu dạng drawer hoặc fullscreen.
+- Không để menu bị tràn khi màn hình nhỏ.
+
+## 6. Thiết kế trang chủ
+
+Trang chủ phải có câu chuyện thương hiệu rõ ràng và dẫn dắt khách hàng từ tìm hiểu doanh nghiệp đến gửi yêu cầu báo giá.
+
+### Section 1 — Hero
+
+Sử dụng hình ảnh lớn về xe bồn vận tải vật liệu rời, nhà máy xi măng hoặc hệ thống kho bãi công nghiệp.
+
+Headline đề xuất:
+
+**Giải pháp cung ứng vật liệu và vận tải công nghiệp.**
+
+Subheadline:
+
+MY SON COMPANY LTD cung cấp các giải pháp phân phối tro bay, xi măng, dầu nhờn và vận chuyển bằng xe bồn, hướng đến sự ổn định và hiệu quả trong hoạt động sản xuất của khách hàng.
+
+Hai nút CTA:
+
+- Nhận báo giá.
+- Khám phá năng lực.
+
+Thiết kế hero khoảng 75–90% chiều cao màn hình desktop, có lớp phủ màu navy nhẹ giúp nội dung dễ đọc.
+
+Có thể sử dụng chuyển cảnh giữa các nhóm sản phẩm với tốc độ hợp lý. Không tạo slideshow gây mất tập trung.
+
+### Section 2 — Giới thiệu doanh nghiệp
+
+Bố cục split layout:
+
+- Bên trái là ảnh doanh nghiệp, đội xe hoặc kho bãi.
+- Bên phải là thông tin công ty, lĩnh vực hoạt động, định hướng phát triển.
+- Nút “Tìm hiểu về My Sơn”.
+
+### Section 3 — Bốn lĩnh vực kinh doanh chính
+
+Thiết kế bốn khối hình ảnh lớn có tính tương tác:
+
+1. Phân phối tro bay.
+2. Phân phối xi măng.
+3. Vận chuyển xe bồn.
+4. Phân phối dầu nhờn.
+
+Mỗi khối bao gồm:
+
+- Hình ảnh ngành nghề.
+- Tên lĩnh vực.
+- Mô tả ngắn.
+- Liên kết xem chi tiết.
+
+Khi hover, hình ảnh có thể zoom nhẹ, nội dung chuyển động tinh tế.
+
+### Section 4 — Sản phẩm và ứng dụng
+
+Giới thiệu các nhóm sản phẩm nổi bật.
+
+Cho phép khách hàng tìm hiểu:
+
+- Đặc điểm sản phẩm.
+- Ứng dụng trong công nghiệp.
+- Quy cách cung ứng.
+- Thông số kỹ thuật.
+- Yêu cầu tư vấn và báo giá.
+
+### Section 5 — Năng lực vận tải
+
+Tạo section nổi bật có hình ảnh đội xe bồn và bối cảnh công nghiệp.
+
+Nội dung:
+
+- Năng lực phương tiện.
+- Khả năng vận chuyển vật liệu dạng bột.
+- Quy trình điều phối.
+- An toàn vận chuyển.
+- Khu vực phục vụ.
+- Theo dõi và hỗ trợ giao nhận.
+
+Chỉ hiển thị số lượng xe, tải trọng, sản lượng vận chuyển và phạm vi hoạt động khi có dữ liệu thực tế được cung cấp.
+
+### Section 6 — Lý do lựa chọn My Sơn
+
+Trình bày các giá trị doanh nghiệp hướng đến:
+
+- Nguồn cung ổn định.
+- Chất lượng sản phẩm được kiểm soát.
+- Giao nhận đúng kế hoạch.
+- Giải pháp phù hợp với nhu cầu khách hàng.
+- Hỗ trợ hợp tác lâu dài.
+
+Có thể thêm bộ đếm thống kê nếu có số liệu đã xác minh.
+
+### Section 7 — Quy trình hợp tác
+
+Thiết kế timeline 5 bước:
+
+1. Tiếp nhận yêu cầu.
+2. Tư vấn sản phẩm và dịch vụ.
+3. Thống nhất báo giá.
+4. Điều phối và giao hàng.
+5. Hỗ trợ sau giao hàng.
+
+### Section 8 — Dự án tiêu biểu
+
+Hiển thị dự án theo bố cục editorial grid.
+
+Mỗi dự án gồm:
+
+- Hình ảnh.
+- Tên dự án.
+- Địa điểm.
+- Sản phẩm hoặc dịch vụ cung cấp.
+- Liên kết chi tiết.
+
+Chỉ sử dụng dự án thực tế đã được doanh nghiệp xác nhận.
+
+### Section 9 — Đối tác và khách hàng
+
+Hiển thị logo của các đối tác, khách hàng thực tế.
+
+Thiết kế đơn giản, đồng nhất tỷ lệ logo.
+
+Không tự tạo danh sách đối tác hoặc sử dụng logo thương hiệu khi chưa được cung cấp.
+
+### Section 10 — Tin tức mới nhất
+
+Hiển thị:
+
+- Một bài viết nổi bật kích thước lớn.
+- Hai hoặc ba bài viết mới nhất.
+- Danh mục bài viết.
+- Ngày đăng.
+- Tiêu đề và mô tả.
+- Nút “Xem tất cả tin tức”.
+
+### Section 11 — CTA liên hệ
+
+Tạo dải banner full-width với hình ảnh công nghiệp và thông điệp:
+
+**Bạn đang tìm kiếm đối tác cung ứng và vận tải đáng tin cậy?**
+
+Nút:
+
+- Nhận báo giá ngay.
+- Liên hệ với chúng tôi.
+
+### Section 12 — Footer
+
+Bao gồm:
+
+- Logo và giới thiệu ngắn.
+- Thông tin doanh nghiệp.
+- Danh mục sản phẩm.
+- Danh mục dịch vụ.
+- Điều hướng nhanh.
+- Hotline, email, địa chỉ.
+- Mạng xã hội thực tế của doanh nghiệp.
+- Chính sách bảo mật.
+- Bản quyền.
+
+## 7. Trang giới thiệu công ty
+
+Xây dựng trang giới thiệu chuyên sâu, bao gồm:
+
+- Hero với tiêu đề và breadcrumb.
+- Tổng quan doanh nghiệp.
+- Lịch sử hình thành và phát triển.
+- Tầm nhìn.
+- Sứ mệnh.
+- Giá trị cốt lõi.
+- Định hướng phát triển.
+- Hình ảnh đội ngũ và cơ sở vật chất.
+- Cam kết với khách hàng.
+- Hồ sơ năng lực có thể tải xuống nếu được cung cấp.
+
+Không tạo lịch sử, năm thành lập hoặc chứng nhận giả.
+
+## 8. Trang sản phẩm
+
+Xây dựng danh mục sản phẩm theo ba nhóm chính.
+
+### Tro bay — Fly Ash
+
+- Giới thiệu tro bay.
+- Nguồn gốc và đặc điểm.
+- Ứng dụng trong bê tông và vật liệu xây dựng.
+- Các chỉ tiêu kỹ thuật.
+- Hình thức cung ứng.
+- Điều kiện bảo quản.
+- Tài liệu kiểm định nếu có.
+- Yêu cầu báo giá.
+
+### Xi măng — Cement
+
+- Danh mục các loại xi măng thực tế đang phân phối.
+- Chủng loại và thương hiệu.
+- Đặc tính kỹ thuật.
+- Ứng dụng.
+- Quy cách đóng bao hoặc cung ứng dạng rời nếu có.
+- Khả năng giao nhận.
+- Tài liệu sản phẩm.
+
+### Dầu nhờn — Lubricants
+
+Hỗ trợ phân loại những nhóm sản phẩm công ty thực tế đang cung cấp, ví dụ:
+
+- Dầu động cơ.
+- Dầu thủy lực.
+- Dầu bánh răng.
+- Dầu công nghiệp.
+- Mỡ bôi trơn.
+
+Cho phép lọc theo:
+
+- Thương hiệu.
+- Nhóm sản phẩm.
+- Ứng dụng.
+- Cấp độ nhớt.
+- Quy cách đóng gói.
+
+### Trang chi tiết sản phẩm
+
+Mỗi sản phẩm cần có:
+
+- Tên sản phẩm.
+- Bộ sưu tập hình ảnh.
+- Mô tả.
+- Đặc điểm nổi bật.
+- Bảng thông số kỹ thuật.
+- Ứng dụng.
+- Quy cách cung ứng.
+- Tài liệu PDF hoặc catalogue.
+- Sản phẩm liên quan.
+- Nút yêu cầu báo giá.
+
+Không tự tạo thông số kỹ thuật, tiêu chuẩn chất lượng hoặc kết quả kiểm nghiệm chưa được xác minh.
+
+## 9. Trang dịch vụ vận chuyển xe bồn
+
+Đây là một trang dịch vụ trọng tâm, cần được thiết kế với hình ảnh chuyên nghiệp.
+
+Nội dung:
+
+- Tổng quan dịch vụ.
+- Các loại vật liệu nhận vận chuyển.
+- Phương tiện và thông số xe thực tế.
+- Vận chuyển xi măng rời và tro bay.
+- Quy trình tiếp nhận đơn vận chuyển.
+- Điều phối phương tiện.
+- Giao nhận và xác nhận hàng hóa.
+- An toàn vận tải.
+- Bảo dưỡng phương tiện.
+- Phạm vi hoạt động.
+- Thư viện hình ảnh đội xe.
+- Biểu mẫu yêu cầu báo giá vận chuyển.
+
+Form báo giá vận chuyển bao gồm:
+
+- Tên doanh nghiệp.
+- Người liên hệ.
+- Số điện thoại.
+- Loại hàng hóa.
+- Khối lượng dự kiến.
+- Điểm lấy hàng.
+- Điểm giao hàng.
+- Thời gian dự kiến.
+- Yêu cầu bổ sung.
+
+## 10. Trang năng lực doanh nghiệp
+
+Tập trung xây dựng sự tin tưởng bằng hình ảnh và dữ liệu thực tế.
+
+Các nhóm nội dung:
+
+- Đội xe vận tải.
+- Hệ thống kho bãi.
+- Nguồn cung sản phẩm.
+- Năng lực điều phối.
+- Quy trình kiểm soát chất lượng.
+- An toàn lao động và vận hành.
+- Khu vực phục vụ.
+- Hồ sơ năng lực.
+
+Sử dụng bảng thống kê, sơ đồ quy trình và bản đồ vùng phục vụ nếu có dữ liệu chính xác.
+
+## 11. Trang dự án và đối tác
+
+### Danh sách dự án
+
+- Bộ lọc theo lĩnh vực.
+- Tìm kiếm dự án.
+- Hình ảnh đại diện.
+- Phân trang hoặc tải thêm.
+
+### Chi tiết dự án
+
+- Tổng quan.
+- Nhu cầu khách hàng.
+- Phạm vi công việc.
+- Sản phẩm và dịch vụ cung cấp.
+- Hình ảnh thực hiện.
+- Kết quả đã xác minh.
+- Dự án liên quan.
+
+### Trang đối tác
+
+- Danh sách đối tác thực tế.
+- Nhóm khách hàng theo ngành.
+- Thông tin hợp tác.
+- CTA trở thành đối tác.
+
+## 12. Hệ thống tin tức và blog
+
+Xây dựng một hệ thống tin tức hoàn chỉnh theo phong cách tạp chí doanh nghiệp hiện đại, không chỉ là một lưới bài viết đơn giản.
+
+### Danh mục
+
+- Tin tức công ty.
+- Tin tức thị trường.
+- Kiến thức về tro bay.
+- Kiến thức về xi măng.
+- Vận tải và logistics.
+- Kiến thức dầu nhờn.
+- Hoạt động doanh nghiệp.
+
+### Trang danh sách tin tức
+
+Bao gồm:
+
+- Bài viết nổi bật.
+- Tin mới nhất.
+- Danh mục bài viết.
+- Thanh tìm kiếm.
+- Bộ lọc.
+- Các bài viết phổ biến.
+- Phân trang.
+- Bài viết theo chủ đề.
+
+### Trang chi tiết bài viết
+
+Bao gồm:
+
+- Breadcrumb.
+- Tiêu đề bài viết.
+- Hình ảnh cover.
+- Tác giả và ngày xuất bản.
+- Thời gian đọc.
+- Mục lục nội dung tự động.
+- Nội dung hỗ trợ heading, hình ảnh, bảng biểu, trích dẫn và danh sách.
+- Nút chia sẻ.
+- Bài viết liên quan.
+- Bài viết trước và sau.
+- CTA liên hệ phù hợp với nội dung bài viết.
+
+Tạo thiết kế typography riêng cho trang đọc bài viết, tối ưu khả năng đọc trên cả desktop và mobile.
+
+Nội dung mẫu có thể sử dụng các chủ đề:
+
+- Tro bay là gì? Ứng dụng trong ngành xây dựng.
+- Vai trò của tro bay trong sản xuất bê tông.
+- Tìm hiểu vận chuyển xi măng rời bằng xe bồn.
+- Lựa chọn dầu nhờn phù hợp với thiết bị công nghiệp.
+- Những yếu tố ảnh hưởng đến hoạt động cung ứng vật liệu xây dựng.
+
+Các bài viết kiến thức cần được kiểm tra nội dung trước khi xuất bản. Tin thị trường phải có nguồn và ngày cập nhật rõ ràng.
+
+## 13. Trang thư viện
+
+Xây dựng thư viện đa phương tiện bao gồm:
+
+- Hình ảnh đội xe.
+- Hình ảnh sản phẩm.
+- Hình ảnh kho bãi.
+- Hoạt động giao nhận.
+- Video giới thiệu doanh nghiệp.
+- Catalogue sản phẩm.
+- Hồ sơ năng lực.
+- Tài liệu kỹ thuật.
+
+Hỗ trợ:
+
+- Bộ lọc danh mục.
+- Lightbox xem ảnh.
+- Xem video.
+- Tải tài liệu được phép công bố.
+
+## 14. Trang liên hệ và yêu cầu báo giá
+
+Trang liên hệ bao gồm:
+
+- Tên đầy đủ của doanh nghiệp.
+- Địa chỉ.
+- Hotline.
+- Email.
+- Giờ làm việc.
+- Bản đồ Google Maps nếu có địa chỉ xác thực.
+- Biểu mẫu liên hệ.
+
+Trang yêu cầu báo giá bao gồm:
+
+- Tên khách hàng.
+- Tên doanh nghiệp.
+- Số điện thoại.
+- Email.
+- Sản phẩm hoặc dịch vụ quan tâm.
+- Số lượng hoặc khối lượng dự kiến.
+- Địa điểm giao hàng.
+- Thời gian yêu cầu.
+- Nội dung bổ sung.
+- Đồng ý với chính sách bảo mật.
+
+Form phải có validation, loading, success và error state thực tế.
+
+Không hiển thị thông báo gửi thành công nếu dữ liệu chưa được lưu hoặc gửi đến hệ thống tiếp nhận.
+
+## 15. Animation và Micro-interaction
+
+Sử dụng chuyển động có chủ đích để nâng cao chất lượng trải nghiệm:
+
+- Smooth scroll.
+- Text reveal.
+- Image reveal.
+- Stagger animation.
+- Hover zoom hình ảnh.
+- Animated underline.
+- Transition giữa các trang.
+- Parallax nhẹ tại một số khu vực hình ảnh lớn.
+- Animated counter cho dữ liệu thực tế.
+- Điều hướng có phản hồi trực quan.
+
+Sử dụng Framer Motion hoặc GSAP khi cần thiết.
+
+Animation phải mượt mà, không gây giật lag, không làm chậm việc đọc nội dung và hỗ trợ prefers-reduced-motion.
+
+Không lạm dụng hiệu ứng 3D hoặc chuyển động liên tục.
+
+## 16. Yêu cầu hình ảnh
+
+Sử dụng hình ảnh chất lượng cao thuộc các chủ đề:
+
+- Xe bồn chở xi măng rời.
+- Xe bồn vận chuyển tro bay.
+- Nhà máy xi măng.
+- Silo chứa vật liệu.
+- Kho bãi công nghiệp.
+- Trạm trộn bê tông.
+- Dầu nhờn và thùng phuy công nghiệp.
+- Hoạt động vận chuyển hàng hóa.
+- Nhân viên và phương tiện thực tế.
+
+Ưu tiên hình ảnh doanh nghiệp cung cấp.
+
+Có thể sử dụng AI-generated images hoặc stock images làm hình minh họa khi chưa có ảnh thực tế, nhưng không được trình bày chúng như đội xe, kho bãi hoặc dự án có thật của My Sơn.
+
+Tối ưu hình ảnh bằng WebP hoặc AVIF, có alt text và lazy loading phù hợp.
+
+## 17. Responsive Design
+
+Thiết kế hoàn chỉnh cho:
+
+- Mobile: 375px trở lên.
+- Tablet: 768px trở lên.
+- Laptop: 1024px trở lên.
+- Desktop: 1440px trở lên.
+- Màn hình lớn: 1920px.
+
+Yêu cầu:
+
+- Mobile-first.
+- Không tràn ngang.
+- Typography co giãn hợp lý.
+- Menu mobile dễ sử dụng.
+- Form dễ nhập liệu.
+- CTA dễ thao tác.
+- Vùng chạm phù hợp.
+- Điều hướng bằng bàn phím.
+- Độ tương phản đạt WCAG AA.
+- Các thành phần có focus state rõ ràng.
+
+Trên mobile có thể thêm thanh liên hệ nhanh gồm Gọi điện, Zalo và Báo giá nếu có thông tin liên hệ thực tế.
+
+## 18. SEO và Performance
+
+Tối ưu SEO cho tất cả các trang:
+
+- Meta title.
+- Meta description.
+- Open Graph.
+- Canonical URL.
+- Sitemap.xml.
+- Robots.txt.
+- URL thân thiện.
+- Semantic HTML.
+- Heading hierarchy.
+- Breadcrumb.
+- Internal linking.
+- Schema.org Organization, Product, Article và BreadcrumbList khi phù hợp.
+
+Nhóm từ khóa mục tiêu:
+
+- Phân phối tro bay.
+- Nhà cung cấp tro bay.
+- Phân phối xi măng.
+- Vận chuyển xi măng rời.
+- Vận chuyển xe bồn.
+- Dầu nhờn công nghiệp.
+- Cung ứng vật liệu xây dựng.
+
+Tối ưu Core Web Vitals, kích thước JavaScript, hình ảnh, font chữ, caching và tốc độ tải trang.
+
+Đặt mục tiêu Lighthouse từ 90 điểm trở lên cho các trang công khai trong điều kiện kiểm thử phù hợp.
+
+## 19. Công nghệ đề xuất
+
+Front-end:
+
+- Next.js App Router.
+- TypeScript.
+- Tailwind CSS.
+- Framer Motion.
+- Lucide Icons.
+
+Back-end:
+
+- ASP.NET Core Web API hoặc Next.js server-side API.
+- PostgreSQL hoặc SQL Server.
+- REST API.
+
+Sử dụng cấu trúc modular, dễ bảo trì và mở rộng.
+
+Tạo các reusable components:
+
+- Header.
+- Footer.
+- MegaMenu.
+- MobileMenu.
+- HeroBanner.
+- ProductCard.
+- ServiceCard.
+- NewsCard.
+- ProjectCard.
+- Breadcrumb.
+- ContactForm.
+- QuoteForm.
+- ImageGallery.
+- Pagination.
+- SearchBar.
+- SectionHeading.
+
+Sử dụng design token thống nhất cho màu sắc, typography, spacing, border radius và animation.
+
+Nếu dự án đã có codebase, hãy đọc và tôn trọng kiến trúc hiện tại trước khi lựa chọn công nghệ hoặc thêm dependency.
+
+## 20. Hệ thống quản trị CMS
+
+Xây dựng trang quản trị riêng tại `/admin`.
+
+Các chức năng:
+
+- Đăng nhập quản trị viên.
+- Quản lý sản phẩm.
+- Quản lý danh mục sản phẩm.
+- Quản lý tin tức và danh mục.
+- Soạn thảo bài viết.
+- Lưu nháp và xuất bản.
+- Quản lý dự án.
+- Quản lý đối tác.
+- Quản lý banner.
+- Quản lý thư viện hình ảnh.
+- Quản lý tài liệu.
+- Quản lý yêu cầu báo giá.
+- Quản lý thông tin doanh nghiệp.
+- Quản lý nội dung SEO.
+- Quản lý người dùng và phân quyền.
+
+Biểu mẫu quản trị bài viết phải hỗ trợ:
+
+- Tiêu đề.
+- Slug.
+- Mô tả ngắn.
+- Nội dung rich text.
+- Ảnh đại diện.
+- Danh mục.
+- Tags.
+- SEO title.
+- SEO description.
+- Trạng thái nháp hoặc xuất bản.
+
+Đảm bảo xác thực và phân quyền phía server, kiểm tra dữ liệu đầu vào, chống spam form, giới hạn upload và bảo vệ thông tin khách hàng.
+
+## 21. Quy trình triển khai
+
+Thực hiện lần lượt:
+
+1. Phân tích thương hiệu và yêu cầu doanh nghiệp.
+2. Xây dựng sitemap.
+3. Xây dựng design system.
+4. Thiết kế layout desktop và mobile.
+5. Phát triển header, footer và các component dùng chung.
+6. Phát triển trang chủ.
+7. Phát triển tất cả các trang con.
+8. Xây dựng hệ thống tin tức và sản phẩm động.
+9. Xây dựng API và CMS.
+10. Tích hợp form liên hệ và báo giá.
+11. Tối ưu SEO và performance.
+12. Kiểm thử và sửa lỗi.
+
+Ưu tiên xây dựng hoàn chỉnh website public trước, sau đó triển khai CMS và các chức năng backend.
+
+## 22. Tiêu chí nghiệm thu
+
+- Giao diện đẹp, có bản sắc riêng và phù hợp lĩnh vực công nghiệp B2B.
+- Không giống website được tạo tự động từ template thông thường.
+- Không chỉ hoàn thiện trang chủ mà bỏ trống các trang con.
+- Tất cả menu, nút, liên kết và chức năng tương tác đều hoạt động.
+- Trang sản phẩm và bài viết có URL riêng.
+- Tìm kiếm, lọc, phân trang hoạt động thực tế.
+- Responsive tốt trên desktop, tablet và mobile.
+- Không có lỗi console nghiêm trọng.
+- Không có lorem ipsum hoặc nội dung trang trí dư thừa.
+- Không tự bịa số liệu, chứng nhận, đối tác và thành tích doanh nghiệp.
+- Các chức năng chưa có backend phải được đánh dấu rõ.
+- Có tài liệu README hướng dẫn cài đặt, chạy, cấu hình và triển khai.
+- Kiểm tra giao diện bằng ảnh chụp màn hình tại các kích thước 375px, 768px và 1440px.
+
+Hãy chủ động đề xuất các cải tiến về UI/UX, cấu trúc nội dung và trải nghiệm khách hàng. Không dừng lại ở bản concept hoặc giải thích lý thuyết. Hãy triển khai đầy đủ website theo các yêu cầu trên, kiểm tra kết quả và sửa những lỗi phát hiện được trước khi bàn giao.
+
+Mục tiêu cuối cùng là tạo ra một website doanh nghiệp công nghiệp cao cấp, thể hiện sự chuyên nghiệp và đáng tin cậy của MY SON COMPANY LTD, có thể sử dụng thực tế và phát triển lâu dài.
